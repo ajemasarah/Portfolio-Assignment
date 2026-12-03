@@ -23,4 +23,4 @@ The contact form uses a `mailto:` action. It opens the visitor’s email app and
 ## Accesing the files in remote
 
 1. Fork the repo 
-2. Then clone using `git clone https://github.com/ajemasarah/Portfolio-Assignment`
+2. Then clone first open cmd then `cd Desktop` then `git clone https://github.com/ajemasarah/Portfolio-Assignment`
