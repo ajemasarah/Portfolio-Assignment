@@ -7,3 +7,10 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 
 .social-icons{display:flex;gap:10px;margin:16px 0 18px}.social-icons a{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:var(--soft-blue);color:var(--blue);transition:transform .2s,background .2s,color .2s}.social-icons a:hover{transform:translateY(-2px);background:var(--blue);color:#fff}.social-icons svg{width:22px;height:22px;fill:currentColor}
+
+@media(max-width:640px){
+  .nav-wrap{min-height:64px;padding-block:8px;align-items:center;flex-direction:row;justify-content:space-between;gap:6px}
+  .nav-wrap .brand{flex:0 0 auto;font-size:.97rem;white-space:nowrap}
+  .nav-links{flex:1;width:auto;justify-content:flex-end;gap:2px}
+  .nav-links a{display:flex;min-height:44px;align-items:center;justify-content:center;padding:7px 8px;font-size:.78rem;white-space:nowrap}
+}
