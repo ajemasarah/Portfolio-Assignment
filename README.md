@@ -14,6 +14,16 @@ A responsive three-page portfolio for The Hero's, a group of eight Information T
 
 Open `index.html` in a web browser. Keep the HTML files, `css` folder, and `assets` folder together.
 
+## Deploy to Vercel
+
+This is a static HTML/CSS site, so it does not need a build command, dependencies, or a Vercel configuration file.
+
+1. Push this repository to GitHub.
+2. In Vercel, choose **Add New → Project** and import the `Portfolio-Assignment` GitHub repository.
+3. Use the repository root (`./`) as the project root and select **Other** as the framework preset.
+4. Leave the install and build commands blank. Set the output directory to `.`.
+5. Choose **Deploy**. Vercel will publish `index.html` and the linked pages, stylesheet, and image assets.
+
 ## Customize
 
 Update the group details and member information in `about.html` if anything changes. The contact form uses a `mailto:` action; add the group's email address to the action in `contact.html` before publishing. The form opens the visitor's email app and does not store messages on a server.
